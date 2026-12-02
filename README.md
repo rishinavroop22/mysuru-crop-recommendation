@@ -8,6 +8,10 @@ A Streamlit application for Mysuru district, Karnataka that:
 4. explains each recommendation with SHAP and LIME,
 5. reports prediction confidence with validated reliability bands.
 
+**Online version:** https://mysuru-crop-recommendation.streamlit.app (it may take about a minute to wake up if nobody has used it recently).
+
+A `Dockerfile` is included for hosting the app in a container (port 8501).
+
 ## Install (Windows)
 
 **1. Install Python 3.12 or newer** from https://www.python.org/downloads/ (numpy and shap need 3.12+; developed and tested on Python 3.14.2, Windows 11). In the installer, tick **"Add python.exe to PATH"**. Check in a new PowerShell window:
