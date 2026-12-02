@@ -1,0 +1,4 @@
+crop,zone,nutrient,a_target,b_soil,c_fym,soil_unit,target_min_q_ha,target_max_q_ha,source
+Ragi,hunsur_zone7,N,3.76,0.28,0,kg_N,35,50,"AICRP-STCR, UAS Bangalore, Zone VII, ragi without FYM: FN = 3.76 T - 0.28 SN (KMnO4-N). Biradar & Jayadeva, Mysore J. Agric. Sci. 55(2):71-77 (2021)"
+Ragi,hunsur_zone7,P2O5,1.83,0.687,0,kg_P2O5,35,50,"AICRP-STCR, UAS Bangalore, Zone VII, ragi without FYM: FP2O5 = 1.83 T - 0.687 SP2O5 (Bray's P2O5). Biradar & Jayadeva (2021)"
+Ragi,hunsur_zone7,K2O,2.17,0.24,0,kg_K2O,35,50,"AICRP-STCR, UAS Bangalore, Zone VII, ragi without FYM: FK2O = 2.17 T - 0.24 SK2O (NH4OAc K2O). Biradar & Jayadeva (2021); the 'T' missing in the printed K equation is restored, which reproduces the paper's Table 1"

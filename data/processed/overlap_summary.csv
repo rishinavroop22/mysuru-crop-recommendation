@@ -1,0 +1,285 @@
+crop,also_fits,records
+Arecanut,Guava,500
+Arecanut,Coconut,492
+Arecanut,Sugarcane,479
+Arecanut,Banana,479
+Arecanut,Mango,479
+Arecanut,Papaya,406
+Arecanut,Sapota,406
+Banana,Sugarcane,500
+Banana,Coconut,500
+Banana,Mango,500
+Banana,Guava,500
+Banana,Arecanut,463
+Banana,Sapota,415
+Banana,Papaya,378
+Beans,Tomato,340
+Beans,Brinjal,340
+Beans,Ragi,336
+Beans,Cowpea,336
+Beans,Black gram,277
+Beans,Green chilli,273
+Beans,Paddy,232
+Beans,Maize,224
+Beans,Jowar,171
+Beans,Red gram,171
+Beans,Cotton,171
+Beans,Green gram,124
+Beans,Onion,94
+Beans,Tobacco,93
+Black gram,Ragi,500
+Black gram,Cowpea,500
+Black gram,Horse gram,409
+Black gram,Maize,342
+Black gram,Jowar,249
+Black gram,Red gram,249
+Black gram,Cotton,249
+Black gram,Green gram,229
+Black gram,Tobacco,89
+Black gram,Beans,84
+Black gram,Tomato,66
+Black gram,Green chilli,66
+Black gram,Brinjal,60
+Black gram,Paddy,31
+Black gram,Onion,31
+Brinjal,Tomato,500
+Brinjal,Beans,500
+Brinjal,Green chilli,426
+Brinjal,Paddy,340
+Brinjal,Ragi,338
+Brinjal,Maize,338
+Brinjal,Cowpea,338
+Brinjal,Black gram,289
+Brinjal,Jowar,178
+Brinjal,Red gram,178
+Brinjal,Cotton,178
+Brinjal,Onion,160
+Brinjal,Green gram,144
+Brinjal,Tobacco,80
+Coconut,Guava,500
+Coconut,Sapota,451
+Coconut,Mango,437
+Coconut,Papaya,260
+Coconut,Sugarcane,239
+Coconut,Banana,220
+Coconut,Arecanut,202
+Cotton,Jowar,500
+Cotton,Ragi,447
+Cotton,Cowpea,447
+Cotton,Red gram,447
+Cotton,Black gram,390
+Cotton,Green gram,356
+Cotton,Horse gram,343
+Cotton,Maize,309
+Cotton,Tobacco,191
+Cotton,Beans,95
+Cotton,Paddy,79
+Cotton,Tomato,79
+Cotton,Brinjal,72
+Cotton,Onion,64
+Cotton,Green chilli,64
+Cowpea,Ragi,500
+Cowpea,Black gram,427
+Cowpea,Maize,350
+Cowpea,Horse gram,340
+Cowpea,Jowar,242
+Cowpea,Red gram,242
+Cowpea,Cotton,242
+Cowpea,Green gram,188
+Cowpea,Beans,146
+Cowpea,Tomato,114
+Cowpea,Tobacco,105
+Cowpea,Brinjal,104
+Cowpea,Green chilli,99
+Cowpea,Paddy,57
+Cowpea,Onion,50
+Green chilli,Tomato,500
+Green chilli,Brinjal,459
+Green chilli,Beans,459
+Green chilli,Paddy,343
+Green chilli,Ragi,322
+Green chilli,Maize,322
+Green chilli,Cowpea,322
+Green chilli,Black gram,322
+Green chilli,Jowar,165
+Green chilli,Red gram,165
+Green chilli,Cotton,165
+Green chilli,Onion,165
+Green chilli,Green gram,153
+Green chilli,Tobacco,47
+Green gram,Ragi,500
+Green gram,Jowar,500
+Green gram,Cowpea,500
+Green gram,Black gram,500
+Green gram,Red gram,500
+Green gram,Cotton,500
+Green gram,Horse gram,387
+Green gram,Maize,351
+Green gram,Tobacco,121
+Green gram,Beans,105
+Green gram,Paddy,78
+Green gram,Tomato,78
+Green gram,Onion,78
+Green gram,Green chilli,78
+Green gram,Brinjal,72
+Guava,Coconut,444
+Guava,Sapota,385
+Guava,Mango,384
+Guava,Papaya,145
+Guava,Sugarcane,140
+Guava,Banana,125
+Guava,Arecanut,119
+Horse gram,Ragi,500
+Horse gram,Cowpea,490
+Horse gram,Black gram,426
+Horse gram,Maize,340
+Horse gram,Red gram,242
+Horse gram,Jowar,239
+Horse gram,Cotton,239
+Horse gram,Green gram,187
+Horse gram,Tobacco,117
+Jowar,Cotton,500
+Jowar,Ragi,428
+Jowar,Cowpea,428
+Jowar,Red gram,428
+Jowar,Black gram,367
+Jowar,Horse gram,338
+Jowar,Green gram,334
+Jowar,Maize,293
+Jowar,Tobacco,186
+Jowar,Beans,82
+Jowar,Paddy,64
+Jowar,Tomato,64
+Jowar,Brinjal,58
+Jowar,Onion,54
+Jowar,Green chilli,54
+Maize,Ragi,500
+Maize,Cowpea,500
+Maize,Horse gram,452
+Maize,Black gram,433
+Maize,Jowar,247
+Maize,Red gram,247
+Maize,Cotton,247
+Maize,Green gram,204
+Maize,Tobacco,109
+Maize,Tomato,48
+Maize,Brinjal,45
+Maize,Beans,45
+Maize,Green chilli,37
+Maize,Paddy,26
+Maize,Onion,20
+Mango,Coconut,500
+Mango,Guava,500
+Mango,Sapota,438
+Mango,Papaya,125
+Mango,Sugarcane,84
+Mango,Banana,84
+Mango,Arecanut,79
+Onion,Paddy,500
+Onion,Ragi,500
+Onion,Maize,500
+Onion,Jowar,500
+Onion,Cowpea,500
+Onion,Black gram,500
+Onion,Red gram,500
+Onion,Cotton,500
+Onion,Tomato,500
+Onion,Green chilli,500
+Onion,Green gram,465
+Onion,Brinjal,458
+Onion,Beans,458
+Onion,Tobacco,162
+Paddy,Tomato,500
+Paddy,Brinjal,467
+Paddy,Beans,467
+Paddy,Green chilli,422
+Paddy,Ragi,244
+Paddy,Maize,244
+Paddy,Jowar,244
+Paddy,Cowpea,244
+Paddy,Red gram,244
+Paddy,Cotton,244
+Paddy,Black gram,200
+Paddy,Onion,200
+Paddy,Green gram,192
+Paddy,Tobacco,110
+Papaya,Coconut,500
+Papaya,Mango,500
+Papaya,Guava,500
+Papaya,Sapota,500
+Papaya,Sugarcane,325
+Papaya,Arecanut,325
+Papaya,Banana,325
+Ragi,Cowpea,484
+Ragi,Black gram,421
+Ragi,Horse gram,395
+Ragi,Maize,331
+Ragi,Red gram,252
+Ragi,Jowar,243
+Ragi,Cotton,243
+Ragi,Green gram,192
+Ragi,Tobacco,116
+Ragi,Beans,95
+Ragi,Tomato,68
+Ragi,Brinjal,64
+Ragi,Green chilli,57
+Ragi,Paddy,37
+Ragi,Onion,30
+Red gram,Ragi,500
+Red gram,Jowar,492
+Red gram,Cowpea,492
+Red gram,Cotton,492
+Red gram,Horse gram,449
+Red gram,Black gram,432
+Red gram,Green gram,386
+Red gram,Maize,350
+Red gram,Tobacco,233
+Red gram,Beans,49
+Red gram,Paddy,37
+Red gram,Tomato,37
+Red gram,Brinjal,35
+Red gram,Onion,33
+Red gram,Green chilli,33
+Sapota,Coconut,500
+Sapota,Guava,500
+Sapota,Mango,453
+Sapota,Papaya,219
+Sapota,Sugarcane,172
+Sapota,Banana,160
+Sapota,Arecanut,148
+Sugarcane,Guava,500
+Sugarcane,Coconut,482
+Sugarcane,Banana,452
+Sugarcane,Mango,452
+Sugarcane,Arecanut,420
+Sugarcane,Sapota,406
+Sugarcane,Papaya,344
+Tobacco,Ragi,500
+Tobacco,Red gram,500
+Tobacco,Jowar,465
+Tobacco,Cowpea,465
+Tobacco,Cotton,465
+Tobacco,Horse gram,459
+Tobacco,Black gram,312
+Tobacco,Maize,295
+Tobacco,Green gram,230
+Tobacco,Beans,39
+Tobacco,Paddy,28
+Tobacco,Tomato,28
+Tobacco,Brinjal,28
+Tobacco,Onion,16
+Tobacco,Green chilli,16
+Tomato,Brinjal,469
+Tomato,Beans,469
+Tomato,Green chilli,440
+Tomato,Paddy,345
+Tomato,Ragi,313
+Tomato,Maize,313
+Tomato,Cowpea,313
+Tomato,Black gram,273
+Tomato,Jowar,158
+Tomato,Red gram,158
+Tomato,Cotton,158
+Tomato,Onion,143
+Tomato,Green gram,134
+Tomato,Tobacco,59

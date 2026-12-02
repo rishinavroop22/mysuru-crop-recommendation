@@ -1,0 +1,6 @@
+model,best_params,cv_f1_macro,test_accuracy,test_precision_macro,test_recall_macro,test_f1_macro,test_top3_accuracy,test_suitability_rate
+Random Forest,"{""clf__max_depth"": 12, ""clf__min_samples_leaf"": 1}",0.279,0.2992,0.2835,0.2992,0.2676,0.6596,0.9946
+SVM,"{""clf__C"": 10, ""clf__gamma"": 0.1}",0.2682,0.2892,0.2685,0.2892,0.253,0.6367,0.9879
+Decision Tree,"{""clf__max_depth"": 10, ""clf__min_samples_leaf"": 5}",0.2667,0.2833,0.2729,0.2833,0.2571,0.6042,0.9938
+Logistic Regression,"{""clf__C"": 10}",0.2559,0.2742,0.2592,0.2742,0.2332,0.6192,0.9604
+KNN,"{""clf__n_neighbors"": 31, ""clf__weights"": ""distance""}",0.2453,0.2662,0.2451,0.2663,0.2373,0.6058,0.9671

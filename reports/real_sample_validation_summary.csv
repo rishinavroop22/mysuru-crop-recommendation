@@ -1,0 +1,7 @@
+season,irrigation,cases,top-3 has a crop grown in the taluk,random 3 crops: same,top-3 crops grown in the taluk (of those with taluk data),random crops: same,top-1 grown in the taluk (of top-1 with taluk data)
+Kharif,Rainfed,86.0,1.0,0.953,0.74,0.739,0.64
+Kharif,Irrigated,86.0,1.0,0.907,0.833,0.701,0.953
+Rabi,Irrigated,86.0,1.0,0.977,0.884,0.75,0.872
+Summer,Irrigated,86.0,1.0,0.907,0.795,0.738,1.0
+Whole year,Irrigated,86.0,0.965,0.953,0.926,0.731,0.978
+All scenarios,,430.0,0.993,0.94,0.826,0.732,0.879

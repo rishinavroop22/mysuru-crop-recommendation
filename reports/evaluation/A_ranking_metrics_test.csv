@@ -1,0 +1,12 @@
+weighting,metric,value,ci95_low,ci95_high
+equal crop shares,Top-1 accuracy,0.2454,0.2283,0.2633
+equal crop shares,Top-3 accuracy,0.57,0.5521,0.5908
+equal crop shares,Mean reciprocal rank,0.46,0.4478,0.473
+equal crop shares,Suitable@1 (top crop fits the soil and season),0.9908,0.9871,0.9942
+equal crop shares,Suitable@3 (share of top-3 crops that fit),0.9707,0.966,0.9753
+equal crop shares,Macro F1,0.1835,0.1688,0.1954
+records weighted by sqrt(area),Top-1 accuracy,0.41,0.3817,0.4373
+records weighted by sqrt(area),Top-3 accuracy,0.7222,0.7017,0.7433
+records weighted by sqrt(area),Mean reciprocal rank,0.5952,0.5758,0.6124
+records weighted by sqrt(area),Suitable@1 (top crop fits the soil and season),0.9979,0.9962,0.9991
+records weighted by sqrt(area),Suitable@3 (share of top-3 crops that fit),0.9757,0.9707,0.9805

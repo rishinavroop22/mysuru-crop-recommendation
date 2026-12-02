@@ -1,0 +1,22 @@
+{
+  "soil_noise": {
+    "cases": 430,
+    "draws": 20,
+    "top1_unchanged": 0.8812790697674419,
+    "top3_jaccard": 0.8558488372093023,
+    "band_unchanged": 0.8916279069767442,
+    "top1_unchanged_by_season": {
+      "Kharif": 0.8770348837209302,
+      "Rabi": 0.7598837209302326,
+      "Summer": 0.9924418604651163,
+      "Whole year": 0.9
+    }
+  },
+  "explanations": {
+    "inputs": 8,
+    "lime_runs": 10,
+    "lime_top3_jaccard": 0.7902777777777777,
+    "shap_lime_spearman_mean": 0.7583333333333333,
+    "shap_lime_spearman_min": 0.43333333333333335
+  }
+}

@@ -1,0 +1,3 @@
+weighting,ECE,Brier,log_loss,mean_confidence,top1_accuracy,AURC_top1_weighted
+equal crop shares,0.1879,0.9015,2.1882,0.4333,0.2454,0.4303
+records weighted by sqrt(area),0.0352,0.7229,1.6552,0.4433,0.41,0.4303

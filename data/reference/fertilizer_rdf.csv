@@ -1,0 +1,25 @@
+crop,basis,N,P2O5,K2O,fym,fym_unit,row_spacing_m,plant_spacing_m,age_rule,source,verified
+Paddy,per_ha,100,50,50,10,t/ha,,,,"UASB Agro-Technologies 2000-2025 (revalidation of RDF for medium/long-duration paddy): RDF kharif 100:50:50, summer 120:60:60 N:P:K kg/ha. FYM 10 t/ha not yet checked",verified (NPK)
+Ragi,per_ha,50,40,25,7.5,t/ha,,,,"Package of Practices UAS GKVK, rainfed ragi 50-40-25 N-P2O5-K2O kg/ha, as cited in Biradar & Jayadeva, Mysore J. Agric. Sci. 55(2):71-77 (2021); FYM 7.5 t/ha from UASB Agro-Technologies 2000-2025",verified
+Maize,per_ha,100,50,50,10,t/ha,,,,"UASB Agro-Technologies 2000-2025 (2009, nutrient management in hybrid maize, Zone 7): 100:50:50 NPK kg/ha. FYM not yet checked",verified (NPK)
+Jowar,per_ha,80,40,40,7.5,t/ha,,,,80:40:40 for hybrid sorghum (UAS Dharwad DSH-3; ICAR Kharif Agro-Advisories 2025). No UAS Bangalore Zone 6/7 figure found,partial
+Horse gram,per_ha,25,50,25,5,t/ha,,,,25:50:25 N:P:K kg/ha used as RDF for horsegram in a UAS Bangalore trial (Mysore J. Agric. Sci.). PoP table not seen,partial
+Cowpea,per_ha,25,50,25,5,t/ha,,,,UASB Agro-Technologies 2000-2025: cowpea RDF 25:50:25 N:P:K kg/ha,verified (NPK)
+Black gram,per_ha,25,50,0,5,t/ha,,,,UASB Agro-Technologies 2000-2025 (2007): RDF 25:50:0 NPK/ha for greengram and blackgram,verified (NPK)
+Green gram,per_ha,25,50,0,5,t/ha,,,,UASB Agro-Technologies 2000-2025 (2007): RDF 25:50:0 NPK/ha for greengram and blackgram,verified (NPK)
+Red gram,per_ha,25,50,0,5,t/ha,,,,"25:50 kg N:P2O5/ha used as the recommended dose in a UAS Raichur pigeonpea fertigation study (Agricultural College, Raichur, 2015-16). UAS Bangalore PoP table not seen",partial
+Sugarcane,per_ha,250,75,190,25,t/ha,,,,"250:75:190 kg N:P2O5:K2O/ha, UAS Dharwad Package of Practices (2021) as cited in a published fertigation trial; UAS Bangalore table not seen",partial
+Cotton,per_ha,80,40,40,5,t/ha,,,,Approved Package of Practice for Cotton in Karnataka: rainfed hybrids (transitional tract) 80:40:40 kg/ha; FYM 5 t/ha rainfed. Zone 6/7 not listed separately,partial
+Tobacco,per_ha,40,30,80,0,t/ha,,,,UASB Agro-Technologies 2000-2025 for FCV tobacco: K2O 40 kg basal + 40 kg at 20 days after planting; 25% of N = 10 kg/ha (total N 40); P2O5 30 kg/ha once in three years where soil P is medium to low,partial
+Coconut,per_plant_year,500,320,1200,50,kg/plant,7.5,7.5,steps:0.333;0.667;1,"ICAR-CPCRI leaflet 'Balanced nutrient management': 500 g:320 g:1200 g N:P2O5:K2O per palm per year, 50 kg FYM. Young-palm steps (1/3, 2/3, full) not in leaflet",verified (adult dose)
+Arecanut,per_plant_year,100,40,140,12,kg/plant,2.7,2.7,steps:0.333;0.667;1,"ICAR-CPCRI leaflet: 100 g:40 g:140 g N:P2O5:K2O per palm per year, 12 kg FYM. Full dose from 3rd year (Kerala Agricultural University extension page)",verified (adult dose)
+Banana,per_plant_cycle,200,108,200,10,kg/plant,1.8,1.8,,"ICAR-IIHR (Bengaluru), Robusta main crop: 200 g N and 200 g K2O per plant (ratoons: 100:200, then 50:50). P2O5 108 g not in the IIHR statement",partial
+Mango,per_plant_year,730,180,680,50,kg/plant,10,10,linear:10,"ICAR-IIHR fertigation schedule lists 738:180:680 for bearing mango (units not stated); an ICAR age table for 10+ yr trees gives a lower dose (urea 500 g, SSP 1 kg, MOP 1 kg)",partial
+Papaya,per_plant_year,250,250,500,10,kg/plant,1.8,1.8,,"ICAR-IIHR: 250 g N, 250 g P2O5, 500 g K2O per plant per year in six equal splits (Coorg Honey Dew)",verified (NPK)
+Guava,per_plant_year,900,600,600,25,kg/plant,6,6,linear:5,"ICAR-IIHR: 900 g N + 600 g P2O5 + 600 g K2O per tree per year, applied in June (Sardar guava), via indiascienceandtechnology.gov.in",verified (adult dose)
+Sapota,per_plant_year,1000,500,750,50,kg/plant,10,10,bands:1-3=250|125|125;4-6=500|250|250;7-10=1000|500|500;11-200=1000|500|750,ICAR-IIHR fertigation schedule age bands: 1-3 yr 250:125:125; 4-6 yr 500:250:250; 7-10 yr 1000:500:500; 11+ yr 1000:500:750 (units taken as g/plant; not stated in the snippet),partial
+Tomato,per_ha,250,250,250,25,t/ha,,,,"250:250:250 kg NPK/ha (hybrids), UAS Bangalore PoP as cited in a UHS Bagalkot study, central dry zone of Karnataka",partial
+Brinjal,per_ha,125,100,50,25,t/ha,,,,No Karnataka source found. Other sources: NHB hybrids 200:100:100; TNAU 100:150:100. Value kept provisional,pending
+Beans,per_ha,64,100,75,25,t/ha,,,,UASB Agro-Technologies 2000-2025: recommended dose 64:100:75 kg NPK/ha (pole bean),partial
+Onion,per_ha,125,75,125,25,t/ha,,,,"N and P: 125:75 kg/ha + 30 t FYM used as the recommended dose at College of Horticulture, UHS Bagalkot; K2O 125 kg/ha is within the NHB range (0-125). UAS Bangalore PoP not seen",partial
+Green chilli,per_ha,150,75,75,25,t/ha,,,,150:75:75 kg NPK/ha cited as RDF in a UAS Bangalore trial (Mandya district) and for irrigated IIHR Arka Haritha (rainfed 100:50:50),verified (NPK)

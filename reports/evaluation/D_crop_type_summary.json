@@ -1,0 +1,12 @@
+{
+  "group_accuracy": 0.38875,
+  "errors_within_type": 0.18995030369961347,
+  "group_diag": {
+    "Cereals": 0.5825,
+    "Commercial": 0.7466666666666667,
+    "Fruits": 0.372,
+    "Plantation": 0.405,
+    "Pulses": 0.314,
+    "Vegetables": 0.104
+  }
+}

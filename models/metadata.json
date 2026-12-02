@@ -1,0 +1,163 @@
+{
+  "best_model": "Random Forest",
+  "selection": "highest 5-fold cross-validated macro F1 on the training-fit split",
+  "classes": [
+    "Arecanut",
+    "Banana",
+    "Beans",
+    "Black gram",
+    "Brinjal",
+    "Coconut",
+    "Cotton",
+    "Cowpea",
+    "Green chilli",
+    "Green gram",
+    "Guava",
+    "Horse gram",
+    "Jowar",
+    "Maize",
+    "Mango",
+    "Onion",
+    "Paddy",
+    "Papaya",
+    "Ragi",
+    "Red gram",
+    "Sapota",
+    "Sugarcane",
+    "Tobacco",
+    "Tomato"
+  ],
+  "features": [
+    "N",
+    "P",
+    "K",
+    "pH",
+    "temperature",
+    "humidity",
+    "rainfall",
+    "season",
+    "irrigation"
+  ],
+  "thresholds_top1": {
+    "High": 0.7472661678744092,
+    "Moderate": null
+  },
+  "thresholds_used": {
+    "High": 0.34040484631072637,
+    "Moderate": 0.2752942725413366
+  },
+  "threshold_rule": "from the top down, the lowest confidence of the final (area-weighted) model at which the predictions inside each band reach 80 % (High) / 70 % (Moderate) top-3 accuracy on the threshold-validation split, with records weighted by the square root of their crop's Mysuru area (same weights as the model)",
+  "area_weighting": {
+    "alpha": 0.5,
+    "source": "data/reference/crop_district_area.csv (PMKSY DIP Mysuru; ICAR-CRIDA plan)",
+    "test, equal crop shares | before weighting": {
+      "top1_accuracy": 0.2992,
+      "top3_accuracy": 0.6596,
+      "suitability_rate": 0.9946
+    },
+    "test, equal crop shares | after weighting": {
+      "top1_accuracy": 0.2454,
+      "top3_accuracy": 0.57,
+      "suitability_rate": 0.9908
+    },
+    "test, crop shares weighted by sqrt(area) | before weighting": {
+      "top1_accuracy": 0.3,
+      "top3_accuracy": 0.6292,
+      "suitability_rate": 0.9946
+    },
+    "test, crop shares weighted by sqrt(area) | after weighting": {
+      "top1_accuracy": 0.41,
+      "top3_accuracy": 0.7222,
+      "suitability_rate": 0.9908
+    }
+  },
+  "band_check_test": {
+    "High": {
+      "n": 1549,
+      "top1_accuracy": 0.5066,
+      "top3_accuracy": 0.8115
+    },
+    "Moderate": {
+      "n": 312,
+      "top1_accuracy": 0.2832,
+      "top3_accuracy": 0.6427
+    },
+    "Uncertain": {
+      "n": 539,
+      "top1_accuracy": 0.1905,
+      "top3_accuracy": 0.4979
+    }
+  },
+  "calibration": {
+    "Before calibration | threshold_val": {
+      "ECE": 0.0431,
+      "Brier": 0.8105,
+      "accuracy": 0.3007,
+      "mean_confidence": 0.3412
+    },
+    "Before calibration | test": {
+      "ECE": 0.0467,
+      "Brier": 0.8066,
+      "accuracy": 0.2992,
+      "mean_confidence": 0.3443
+    },
+    "After calibration | threshold_val": {
+      "ECE": 0.0857,
+      "Brier": 0.8442,
+      "accuracy": 0.2944,
+      "mean_confidence": 0.3622
+    },
+    "After calibration | test": {
+      "ECE": 0.0763,
+      "Brier": 0.8385,
+      "accuracy": 0.295,
+      "mean_confidence": 0.3683
+    }
+  },
+  "calibration_decision": "sigmoid calibration not kept: validation ECE 0.0431 before vs 0.0857 after",
+  "baseline_random_accuracy": 0.0417,
+  "feature_ranges": {
+    "N": [
+      131.1,
+      328.3
+    ],
+    "P": [
+      7.2,
+      133.9
+    ],
+    "K": [
+      39.6,
+      630.7
+    ],
+    "pH": [
+      4.5,
+      8.3
+    ],
+    "temperature": [
+      20.31,
+      28.79
+    ],
+    "humidity": [
+      46.48,
+      90.02
+    ],
+    "rainfall": [
+      86.5,
+      2563.7
+    ]
+  },
+  "categories": {
+    "season": [
+      "Kharif",
+      "Rabi",
+      "Summer",
+      "Whole year"
+    ],
+    "irrigation": [
+      "Irrigated",
+      "Rainfed"
+    ]
+  },
+  "seed": 42,
+  "train_seconds": 66.2
+}

@@ -1,0 +1,199 @@
+point,season,year,temperature,humidity,rainfall
+mysuru_zone6,Kharif,2000,23.38,80.1,559.5
+mysuru_zone6,Kharif,2001,23.6,79.56,447.7
+mysuru_zone6,Kharif,2002,24.17,77.41,319.7
+mysuru_zone6,Kharif,2003,24.24,77.91,360.7
+mysuru_zone6,Kharif,2004,23.11,83.65,541.6
+mysuru_zone6,Kharif,2005,23.64,82.72,558.7
+mysuru_zone6,Kharif,2006,23.81,79.66,416.7
+mysuru_zone6,Kharif,2007,23.44,83.71,691.5
+mysuru_zone6,Kharif,2008,23.41,81.86,607.6
+mysuru_zone6,Kharif,2009,23.56,81.37,558.5
+mysuru_zone6,Kharif,2010,23.49,82.26,561.0
+mysuru_zone6,Kharif,2011,23.58,78.87,390.2
+mysuru_zone6,Kharif,2012,24.28,75.2,316.2
+mysuru_zone6,Kharif,2013,23.1,82.82,622.5
+mysuru_zone6,Kharif,2014,23.81,81.22,577.7
+mysuru_zone6,Kharif,2015,24.77,75.56,293.7
+mysuru_zone6,Kharif,2016,24.24,76.26,332.1
+mysuru_zone6,Kharif,2017,24.33,77.98,532.4
+mysuru_zone6,Kharif,2018,24.26,76.29,331.5
+mysuru_zone6,Kharif,2019,24.52,77.13,435.1
+mysuru_zone6,Kharif,2020,23.82,81.39,525.1
+mysuru_zone6,Kharif,2021,23.92,80.1,424.3
+mysuru_zone6,Kharif,2022,23.47,83.29,1076.0
+mysuru_zone6,Kharif,2023,25.28,73.47,330.9
+mysuru_zone6,Kharif,2024,24.24,80.09,444.6
+mysuru_zone6,Rabi,2000,21.65,72.62,213.5
+mysuru_zone6,Rabi,2001,22.27,74.09,158.7
+mysuru_zone6,Rabi,2002,22.74,67.26,233.4
+mysuru_zone6,Rabi,2003,22.84,67.83,191.5
+mysuru_zone6,Rabi,2004,21.98,73.14,168.2
+mysuru_zone6,Rabi,2005,20.83,82.48,431.1
+mysuru_zone6,Rabi,2006,22.66,70.19,167.4
+mysuru_zone6,Rabi,2007,21.07,77.62,224.5
+mysuru_zone6,Rabi,2008,21.24,75.54,228.2
+mysuru_zone6,Rabi,2009,22.86,73.38,150.7
+mysuru_zone6,Rabi,2010,21.75,80.82,303.8
+mysuru_zone6,Rabi,2011,22.64,68.13,174.7
+mysuru_zone6,Rabi,2012,23.34,65.75,159.1
+mysuru_zone6,Rabi,2013,22.37,71.72,161.2
+mysuru_zone6,Rabi,2014,22.48,69.94,153.7
+mysuru_zone6,Rabi,2015,23.02,71.68,220.8
+mysuru_zone6,Rabi,2016,23.68,55.38,94.7
+mysuru_zone6,Rabi,2017,21.74,77.85,215.8
+mysuru_zone6,Rabi,2018,23.52,61.52,131.3
+mysuru_zone6,Rabi,2019,22.94,77.97,267.8
+mysuru_zone6,Rabi,2020,22.13,80.66,320.8
+mysuru_zone6,Rabi,2021,21.94,83.9,496.1
+mysuru_zone6,Rabi,2022,21.3,80.32,321.9
+mysuru_zone6,Rabi,2023,24.18,70.0,175.1
+mysuru_zone6,Summer,2000,27.25,52.55,135.4
+mysuru_zone6,Summer,2001,27.12,51.78,273.3
+mysuru_zone6,Summer,2002,27.61,48.58,149.8
+mysuru_zone6,Summer,2003,28.29,48.66,102.5
+mysuru_zone6,Summer,2004,26.78,51.78,300.7
+mysuru_zone6,Summer,2005,27.36,52.12,212.8
+mysuru_zone6,Summer,2006,26.4,55.32,234.8
+mysuru_zone6,Summer,2007,27.22,50.73,199.4
+mysuru_zone6,Summer,2008,25.9,59.62,265.8
+mysuru_zone6,Summer,2009,27.3,48.63,182.7
+mysuru_zone6,Summer,2010,27.59,52.34,225.3
+mysuru_zone6,Summer,2011,26.54,53.12,199.9
+mysuru_zone6,Summer,2012,27.52,48.69,114.9
+mysuru_zone6,Summer,2013,27.73,50.87,187.8
+mysuru_zone6,Summer,2014,27.43,48.92,183.3
+mysuru_zone6,Summer,2015,26.24,55.14,272.4
+mysuru_zone6,Summer,2016,28.73,47.79,127.7
+mysuru_zone6,Summer,2017,27.12,51.35,263.6
+mysuru_zone6,Summer,2018,26.77,53.22,248.3
+mysuru_zone6,Summer,2019,28.53,47.19,215.9
+mysuru_zone6,Summer,2020,28.04,49.88,154.9
+mysuru_zone6,Summer,2021,26.46,55.02,302.8
+mysuru_zone6,Summer,2022,26.43,58.82,313.9
+mysuru_zone6,Summer,2023,26.62,52.52,197.6
+mysuru_zone6,Summer,2024,28.79,46.48,176.3
+mysuru_zone6,Whole year,2000,24.1,68.19,905.6
+mysuru_zone6,Whole year,2001,24.29,68.52,882.8
+mysuru_zone6,Whole year,2002,24.83,64.95,703.9
+mysuru_zone6,Whole year,2003,25.1,64.86,651.4
+mysuru_zone6,Whole year,2004,23.98,69.08,1007.8
+mysuru_zone6,Whole year,2005,24.22,71.05,1204.7
+mysuru_zone6,Whole year,2006,24.08,70.0,820.5
+mysuru_zone6,Whole year,2007,24.04,69.67,1116.9
+mysuru_zone6,Whole year,2008,23.51,72.57,1102.3
+mysuru_zone6,Whole year,2009,24.39,68.04,891.6
+mysuru_zone6,Whole year,2010,24.45,71.15,1090.7
+mysuru_zone6,Whole year,2011,24.12,67.9,764.9
+mysuru_zone6,Whole year,2012,24.96,63.57,590.2
+mysuru_zone6,Whole year,2013,24.47,67.92,970.9
+mysuru_zone6,Whole year,2014,24.58,66.85,913.8
+mysuru_zone6,Whole year,2015,24.67,67.08,786.0
+mysuru_zone6,Whole year,2016,25.58,60.29,550.2
+mysuru_zone6,Whole year,2017,24.47,68.23,1018.3
+mysuru_zone6,Whole year,2018,24.76,65.08,710.2
+mysuru_zone6,Whole year,2019,25.24,66.1,919.1
+mysuru_zone6,Whole year,2020,24.77,69.72,967.0
+mysuru_zone6,Whole year,2021,24.17,72.74,1253.0
+mysuru_zone6,Whole year,2022,23.85,74.73,1713.8
+mysuru_zone6,Whole year,2023,25.02,66.12,691.2
+mysuru_zone6,Whole year,2024,25.5,67.76,976.8
+hunsur_zone7,Kharif,2000,21.89,86.94,979.1
+hunsur_zone7,Kharif,2001,21.9,87.92,1093.3
+hunsur_zone7,Kharif,2002,22.37,85.85,776.7
+hunsur_zone7,Kharif,2003,22.46,86.64,1010.7
+hunsur_zone7,Kharif,2004,21.85,88.96,1048.0
+hunsur_zone7,Kharif,2005,22.36,88.51,1240.8
+hunsur_zone7,Kharif,2006,22.09,88.18,1243.3
+hunsur_zone7,Kharif,2007,22.09,89.88,1590.4
+hunsur_zone7,Kharif,2008,22.08,87.67,1171.9
+hunsur_zone7,Kharif,2009,22.06,88.62,1455.7
+hunsur_zone7,Kharif,2010,22.11,88.52,1580.6
+hunsur_zone7,Kharif,2011,21.78,88.08,1372.5
+hunsur_zone7,Kharif,2012,22.16,86.28,1225.5
+hunsur_zone7,Kharif,2013,21.65,90.02,2178.8
+hunsur_zone7,Kharif,2014,22.27,88.96,1814.0
+hunsur_zone7,Kharif,2015,22.96,84.12,742.6
+hunsur_zone7,Kharif,2016,22.75,82.44,587.0
+hunsur_zone7,Kharif,2017,23.0,83.35,696.6
+hunsur_zone7,Kharif,2018,22.71,82.68,580.7
+hunsur_zone7,Kharif,2019,23.17,82.54,720.9
+hunsur_zone7,Kharif,2020,22.61,85.82,864.8
+hunsur_zone7,Kharif,2021,22.66,84.85,660.8
+hunsur_zone7,Kharif,2022,22.41,86.32,1240.4
+hunsur_zone7,Kharif,2023,23.74,79.34,514.0
+hunsur_zone7,Kharif,2024,22.94,85.39,772.3
+hunsur_zone7,Rabi,2000,20.79,74.62,203.2
+hunsur_zone7,Rabi,2001,21.2,77.97,193.0
+hunsur_zone7,Rabi,2002,21.43,72.98,344.8
+hunsur_zone7,Rabi,2003,21.7,71.65,182.0
+hunsur_zone7,Rabi,2004,21.03,76.48,189.4
+hunsur_zone7,Rabi,2005,20.31,82.89,330.5
+hunsur_zone7,Rabi,2006,20.84,78.34,254.9
+hunsur_zone7,Rabi,2007,20.34,78.96,228.9
+hunsur_zone7,Rabi,2008,20.49,76.9,243.3
+hunsur_zone7,Rabi,2009,21.32,80.71,270.0
+hunsur_zone7,Rabi,2010,20.76,84.04,417.1
+hunsur_zone7,Rabi,2011,20.97,75.58,216.8
+hunsur_zone7,Rabi,2012,21.54,73.98,217.3
+hunsur_zone7,Rabi,2013,21.06,77.48,188.7
+hunsur_zone7,Rabi,2014,20.92,77.1,164.7
+hunsur_zone7,Rabi,2015,22.26,73.42,200.9
+hunsur_zone7,Rabi,2016,22.54,60.4,86.5
+hunsur_zone7,Rabi,2017,21.38,76.64,155.1
+hunsur_zone7,Rabi,2018,22.48,65.01,144.4
+hunsur_zone7,Rabi,2019,22.16,80.5,279.2
+hunsur_zone7,Rabi,2020,21.48,82.14,353.6
+hunsur_zone7,Rabi,2021,21.22,85.72,626.1
+hunsur_zone7,Rabi,2022,20.84,79.81,272.9
+hunsur_zone7,Rabi,2023,23.23,73.96,204.7
+hunsur_zone7,Summer,2000,25.87,57.09,131.2
+hunsur_zone7,Summer,2001,25.86,57.37,284.1
+hunsur_zone7,Summer,2002,26.3,53.92,168.4
+hunsur_zone7,Summer,2003,26.77,55.94,106.8
+hunsur_zone7,Summer,2004,25.58,56.52,442.0
+hunsur_zone7,Summer,2005,26.34,55.89,161.5
+hunsur_zone7,Summer,2006,25.46,57.84,333.7
+hunsur_zone7,Summer,2007,25.8,57.77,204.4
+hunsur_zone7,Summer,2008,24.5,64.73,303.8
+hunsur_zone7,Summer,2009,26.13,54.51,178.6
+hunsur_zone7,Summer,2010,26.13,60.02,228.5
+hunsur_zone7,Summer,2011,25.04,59.9,192.2
+hunsur_zone7,Summer,2012,26.08,54.56,130.5
+hunsur_zone7,Summer,2013,26.1,58.21,197.8
+hunsur_zone7,Summer,2014,25.85,56.9,248.2
+hunsur_zone7,Summer,2015,25.0,60.96,295.4
+hunsur_zone7,Summer,2016,27.51,53.89,111.3
+hunsur_zone7,Summer,2017,25.94,55.44,255.6
+hunsur_zone7,Summer,2018,25.76,56.43,279.1
+hunsur_zone7,Summer,2019,27.36,51.9,175.4
+hunsur_zone7,Summer,2020,26.66,56.06,178.3
+hunsur_zone7,Summer,2021,25.28,60.5,269.7
+hunsur_zone7,Summer,2022,25.14,64.1,307.2
+hunsur_zone7,Summer,2023,25.8,53.56,134.5
+hunsur_zone7,Summer,2024,27.55,52.89,192.6
+hunsur_zone7,Whole year,2000,22.82,73.0,1309.1
+hunsur_zone7,Whole year,2001,22.98,74.18,1576.5
+hunsur_zone7,Whole year,2002,23.36,71.43,1289.8
+hunsur_zone7,Whole year,2003,23.59,71.71,1297.7
+hunsur_zone7,Whole year,2004,22.85,73.31,1673.6
+hunsur_zone7,Whole year,2005,23.22,74.94,1736.6
+hunsur_zone7,Whole year,2006,22.73,75.6,1834.4
+hunsur_zone7,Whole year,2007,22.77,75.21,2025.2
+hunsur_zone7,Whole year,2008,22.36,76.61,1719.0
+hunsur_zone7,Whole year,2009,23.09,74.07,1903.8
+hunsur_zone7,Whole year,2010,23.12,77.36,2226.7
+hunsur_zone7,Whole year,2011,22.48,75.44,1781.5
+hunsur_zone7,Whole year,2012,23.18,72.0,1573.3
+hunsur_zone7,Whole year,2013,22.98,74.65,2563.7
+hunsur_zone7,Whole year,2014,23.07,74.29,2227.8
+hunsur_zone7,Whole year,2015,23.29,73.3,1237.9
+hunsur_zone7,Whole year,2016,24.3,66.0,778.3
+hunsur_zone7,Whole year,2017,23.48,71.27,1115.0
+hunsur_zone7,Whole year,2018,23.62,69.22,1004.2
+hunsur_zone7,Whole year,2019,24.16,69.91,1174.9
+hunsur_zone7,Whole year,2020,23.67,74.02,1349.0
+hunsur_zone7,Whole year,2021,23.14,76.64,1601.8
+hunsur_zone7,Whole year,2022,22.85,77.79,1818.9
+hunsur_zone7,Whole year,2023,24.01,68.86,814.2
+hunsur_zone7,Whole year,2024,24.39,72.62,1283.2
