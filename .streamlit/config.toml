@@ -1,0 +1,9 @@
+[client]
+# Visitors see only the app: no Streamlit main menu or deploy button
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#2e7d32"
